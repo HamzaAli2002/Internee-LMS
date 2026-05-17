@@ -1,0 +1,71 @@
+name: internee_lms
+description: Internee.pk LMS — Dynamic Flutter App
+publish_to: 'none'
+version: 2.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.2
+
+  # HTTP
+  http: ^1.2.2
+
+  # Navigation
+  go_router: ^14.3.0
+
+  # Video Players
+  youtube_player_flutter: ^9.1.1   # Mobile native player
+  webview_flutter: ^4.10.0         # Web fallback
+
+  # UI
+  google_fonts: ^6.2.1
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  percent_indicator: ^4.2.3
+  flutter_animate: ^4.5.0
+
+  # Storage
+  shared_preferences: ^2.3.3
+
+  # Utils
+  url_launcher: ^6.3.1
+
+  cupertino_icons: ^1.0.8
+
+  path_provider: ^2.1.4
+  share_plus: ^10.0.2
+
+  # Firebase
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+  windows:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+    icon_size: 48
+  adaptive_icon_background: "#4F46E5"
+  adaptive_icon_foreground: "assets/icon/app_icon_foreground.png"
+
+flutter:
+  uses-material-design: true
