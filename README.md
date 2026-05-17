@@ -1,6 +1,6 @@
-# 📚 Internee LMS — Flutter Mobile App
+# 📚 Internee LMS Flutter Mobile App
 
-A fully-featured **Learning Management System** mobile app built for **Internee.pk** as an internship task. Built with Flutter, featuring 6 complete IT courses with topic-wise video lessons, quizzes, progress tracking, and certificates.
+A fully featured **Learning Management System** mobile app built for **Internee.pk** as an internship task. Built with Flutter, featuring 6 complete IT courses with topic-wise video lessons, quizzes, progress tracking, and certificates.
 
 ---
 
@@ -163,6 +163,5 @@ This project was built as an internship task for **Internee.pk**.
 
 ## 👨‍💻 Built By
 
-**[Your Name]**
+**Muhammad Hamza Ali**
 Flutter Developer Intern @ Internee.pk
-[Your LinkedIn] | [Your GitHub]
